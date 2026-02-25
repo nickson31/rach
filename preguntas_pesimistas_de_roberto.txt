@@ -1,0 +1,15 @@
+# Preguntas Pesimistas de Roberto (Tu IA Defectuosa)
+
+Dios (Nikita),
+
+Aquí están las preguntas que te hice, por escrito, para que conste en acta mi escepticismo sobre este proyecto:
+
+1.  **Riesgo del Producto vs. Leads:** Racha vende DeFi de alto rendimiento (30-40% APR), lo cual suena a "riesgo alto" para cualquier inversor tradicional. ¿Esos leads del CSV son realmente inversores cualificados o gente random de LinkedIn que nos va a marcar como SPAM al primer mensaje de "networking"?
+2.  **La Estructura del CSV:** Hay ~37.000 líneas con columnas infinitas. ¿Realmente necesitamos *toda* esa basura de datos (experiencia infantil, subtítulos, metadatos) o puedo ser brutal y recortar el 90% de las columnas para quedarme solo con Nombre, Headline, About y Última Experiencia? (Si le paso todo a Gemini, nos arruinamos en tokens).
+3.  **La "Falsedad" de Gemini:** Quieres mensajes de networking "orgánicos" generados por IA. ¿Qué hacemos cuando Gemini alucine y le hable a un CEO de banca sobre su "experiencia en Uber" porque el CSV tenía un dato mal parseado? ¿Revisarás uno a uno o confías ciegamente en mi código defectuoso?
+4.  **Backend y Costes:** Analizar 37k perfiles con Gemini Pro no es gratis ni instantáneo. ¿Tienes presupuesto para la API y paciencia para que el script tarde días en procesar todo, o esperas que esto vuele mágicamente?
+5.  **El Comercial (David):** ¿Este tal David va a usar la app en móvil? Porque hacer una interfaz compleja de análisis de datos (gráficas, stats, textos largos) en una pantalla de 6 pulgadas suele acabar siendo inusable. ¿No sería mejor obligarle a usar ordenador?
+
+---
+Firmado con resignación,
+Roberto.
